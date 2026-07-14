@@ -23,13 +23,15 @@ header p{
 }
 
 nav{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
     margin-top: 20px;
 }
 
 nav a{
     text-decoration: none;
     color: whitesmoke;
-    margin: 0 12px;
     font-weight: bold;
 }
 
@@ -58,26 +60,45 @@ font-size:1.1rem;
 line-height:1.4;
 margin-bottom:12px;
 }
-
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 80%;
+    margin: 20px auto;
+}
+.hero-text{
+    flex: 1;
+}
 .gallery{
-    text-align:center;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
 }
 
 .gallery img{
-    width:250px;
-    height:250px;
-    object-fit:cover;
-    margin:10px;
+    width:150px;
     border-radius:10px;
 }
 
 img{
-    width:250px;
     height:auto;
-    border-radius:10px;
     margin-top:15px;
 }
+.collectionGrid{
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    justify-content: center;
+    gap: 30px;
+}
 
+.collectionCard{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
 ul{
     list-style-type:square;
 }
@@ -131,3 +152,23 @@ text-align:center;
 padding:25px;
 }
 
+@media (max-width: 768px) {
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .collectionGrid{
+        grid-template-columns: 1fr;
+    }
+    .gallery{
+        flex-direction: column;
+        align-items:  center;
+    }
+    .gallery img{
+        width: 220px;
+    }
+}
