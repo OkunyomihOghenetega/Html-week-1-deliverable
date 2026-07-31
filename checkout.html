@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KYRIOS Jewelry | Checkout</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+
+<header>
+    <div class="brand">
+        <h1>KYRIOS Jewelry</h1>
+        <p>Luxury. Faith. Timeless Beauty.</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="checkout.html">Checkout</a>
+       <a href="#cartSection"  class="cart-icon">
+            🛒 <span id="cartCount">0</span>
+        </a>
+    </nav>
+
+</header>
+
+<section class="checkout-section">
+
+    <h2>Checkout</h2>
+
+    <p>Complete your details to finalize your KYRIOS Jewelry order.</p>
+
+    <div id="checkoutItems"> </div>
+
+    <h3>Total: ₦<span id="checkoutTotal">0</span></h3>
+
+    <form action="confirmation.html" method="GET" id="checkoutForm">
+
+        <h3>Customer Information</h3>
+
+            <label for="firstname"> First Name: </label>
+            <input type="text" id="firstname" name="firstname" required>
+
+            <label for="lastname"> Last Name: </label>
+            <input type="text" id="lastname" name="lastname" required>
+
+            <label for="email"> Email Address: </label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="number"> Phone Number: </label>
+            <input type="tel" id="number" name="number" required maxlength="14">
+
+        <h3>Delivery Information</h3>
+
+            <label for="deliveryAddress"> Delivery Address: </label>
+            <textarea id="deliveryAddress" name="deliveryAddress" required></textarea>
+
+            <label for="date">Preferred Delivery Date: </label>
+            <input type="date" id="date" name="date" required>
+
+        <h3>Payment Method</h3>
+
+            <label> <input type="radio" name="payment" required> Bank Transfer </label>
+
+            <label> <input type="radio" name="payment"> Card Payment </label>
+
+            <label> <input type="radio"name="payment"> Cash On Delivery </label>
+
+        <h3>Additional Services</h3>
+
+            <label> <input type="checkbox" name="gift"> Gift Packaging </label>
+
+            <label> <input type="checkbox" name="engraving"> Engraving </label>
+
+            <label>Additional Order Notes:</label>
+            <textarea rows="5" cols="30" name="notes"></textarea>
+
+            <button type="submit">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>
+    2026 KYRIOS Jewelry. Designed with excellence and faith.
+    </p>
+</footer>
+
+<script src="checkout.js"></script>
+
+</body>
+</html>
